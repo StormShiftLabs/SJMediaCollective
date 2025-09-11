@@ -1,0 +1,393 @@
+# 📌 Replit Project Prompt for SJ Media Collective
+
+## **Goal:**
+Build a premium, dark-themed agency website for SJ Media Collective that positions you as the only agency handling both visual storytelling AND technical implementation. The site should feel sophisticated, modern, and professional with smooth animations, video backgrounds, and strong lead generation. Must export cleanly for direct SiteGround upload.
+
+## **Brand Positioning:**
+- **Company**: SJ Media Collective
+- **USP**: "We're the only agency that handles both your visual story AND your digital foundation - from concept to code"
+- **Tagline**: "Visual Storytelling Meets Technical Excellence"
+- **Positioning**: Premium creative + technical agency for businesses needing complete digital presence
+- **Target Clients**: Growing businesses, established companies, professional services
+
+## **Pages Required**
+
+### **1. Home Page**
+**Hero Section with Video Background:**
+- Full-screen dark video background (professional office, creative workspace, or abstract tech/creative elements)
+- Video overlay with subtle dark gradient (70% opacity)
+- Headline: "Visual Storytelling Meets Technical Excellence"
+- Subheadline: "We're the only agency that handles both your visual story AND your digital foundation - from concept to code"
+- CTA buttons: "View Our Work" and "Get Free Quote"
+- Subtle parallax scroll effect on video
+- Video should loop seamlessly and be optimized for web
+
+**Services Preview:**
+- 4 service cards in uniform grid (equal heights):
+  - **Web Development**: "Custom websites that convert visitors into customers"
+  - **Photography**: "Professional photography that tells your brand story"
+  - **Videography**: "Cinematic videos that engage and inspire"
+  - **Software Development**: "Custom applications that solve real business problems"
+- Each card with hover animations, icons, and "Learn More" buttons
+- Cards should have subtle glow effects on hover
+
+**Featured Case Studies:**
+- 3-4 highlighted projects with before/after images
+- Each showing: Challenge, Solution, Results with metrics
+- "View All Projects" CTA button
+- Smooth scroll animations on reveal
+
+**Why Choose Us:**
+- 3-column grid with animated counters:
+  - "10+ Years Combined Experience"
+  - "50+ Successful Projects"
+  - "100% Client Satisfaction"
+- Professional headshots of you and your wife
+- Subtle background animations
+
+**Testimonials:**
+- 3-4 client testimonials with photos and company names
+- Carousel/slider with smooth transitions
+- Video testimonials if available
+
+**Lead Magnet Section:**
+- "Get Your Free Digital Audit" banner with gradient background
+- Form fields: Name, Email, Company, Project Type
+- "Download Our Creative Brief Template" CTA
+- Animated form validation
+
+**Footer:**
+- Contact info, social links, service links, copyright
+- Dark theme with subtle gradients
+
+### **2. Services Page**
+**Hero Banner:**
+- Dark background with overlay text
+- "Complete Creative & Digital Solutions"
+- Subtle particle animation background
+
+**Service Categories with Detailed Descriptions:**
+
+**Web Development:**
+- Custom websites, e-commerce, web applications
+- Technologies: React, TypeScript, WordPress, Shopify
+- Pricing: Starting at $7,000
+- Process: Discovery → Design → Development → Deploy
+- Case study preview
+
+**Photography:**
+- Business headshots, product photography, event coverage
+- Commercial, lifestyle, architectural photography
+- Pricing: Starting at $500/session
+- Portfolio preview with hover effects
+
+**Videography:**
+- Brand videos, product demos, social media content
+- Drone footage, motion graphics, editing
+- Pricing: Starting at $1,500/project
+- Video preview thumbnails
+
+**Software Development:**
+- Custom applications, mobile apps, automation tools
+- Technologies: React Native, Python, Node.js
+- Pricing: Starting at $5,000
+- Code snippet animations
+
+**Package Offerings:**
+- **Starter Package** ($5,000-8,000): Basic digital presence
+- **Growth Package** ($12,000-18,000): Complete brand package
+- **Premium Package** ($25,000-35,000): Full-service creative + technical
+- **Enterprise Package** ($50,000+): Custom solutions + ongoing partnership
+
+**Process Section:**
+- 4-step process with icons and descriptions
+- "Ready to Start Your Project?" CTA
+- Animated progress indicators
+
+### **3. Portfolio Page**
+**Filter System:**
+- Tabs: All, Web Development, Photography, Videography, Software
+- Smooth transitions between categories
+- Animated filter buttons
+
+**Projects to Use**
+- This is a rebuild combining two of my business websites SJmediaCollective and a combination of stormshiftlabs.com, please use my portfolio projects from these sites. 
+
+**Project Grid:**
+- Masonry layout with hover effects
+- Each project card: Image, title, category, brief description
+- Click to open detailed case study modal
+- Lazy loading for performance
+
+**Case Study Modals:**
+- Full-screen overlay with project details
+- Challenge, Solution, Results, Technologies used
+- Client testimonial, project timeline
+- Before/after images, live project links
+- Smooth modal animations
+
+### **4. About Page**
+**Hero Section:**
+- Professional photo of you and your wife
+- "Meet the Creative Minds Behind SJ Media Collective"
+- Dark background with subtle animations
+
+**Our Story:**
+- How the two businesses merged
+- Your combined expertise and vision
+- Timeline of key milestones
+- Animated timeline elements
+
+**Team Section:**
+- Individual bios with professional photos
+- Skills and specializations
+- Personal touches and interests
+- Hover effects on team cards
+
+**Values & Mission:**
+- 3-4 core values with icons
+- Mission statement about creative excellence
+- Vision for the future
+- Animated value cards
+
+**Stats Section:**
+- Animated counters: Projects completed, clients served, years experience
+- Awards or recognition (if any)
+- Smooth counter animations
+
+### **5. Contact Page**
+**Hero Banner:**
+- Dark background with contact form overlay
+- Subtle particle animation
+
+**Contact Form:**
+- Fields: Name, Email, Company, Project Type, Budget Range, Timeline, Message
+- "Get Free Quote" CTA button
+- Form validation and success messages
+- Animated form elements
+
+**Contact Information:**
+- Phone (click-to-call), email (click-to-email)
+- Office address (if applicable)
+- Social media links
+- Animated contact cards
+
+**Service Areas:**
+- Map showing service coverage
+- "We serve clients nationwide" text
+- Interactive map elements
+
+**FAQ Section:**
+- 6-8 common questions about services, pricing, timeline
+- Accordion-style expandable answers
+- Smooth accordion animations
+
+### **6. Partner Program Page**
+**Hero Section:**
+- "Join Our Partner Network"
+- "Earn 15-20% Commission on Referrals"
+- Professional partner testimonial
+
+**How It Works:**
+- 3-step process with icons
+- Commission structure explanation
+- Payout terms and conditions
+
+**Partner Benefits:**
+- No upfront costs or commitments
+- We handle all client communication
+- Regular updates on referral status
+- Professional marketing materials
+- Dedicated partner portal
+
+**Ideal Partners:**
+- Marketing agencies
+- Business consultants
+- Accountants and CPAs
+- Real estate professionals
+- Other service providers
+
+**Partner Resources:**
+- Referral tracking system
+- Marketing materials download
+- Commission calculator
+- Partner agreement
+- FAQ section
+
+## **Design & Styling Requirements**
+
+### **Color Scheme:**
+- **Primary**: Deep navy (#0a0a0a) or charcoal (#1a1a1a)
+- **Secondary**: Dark gray (#2d2d2d)
+- **Accent**: Electric cyan (#00ffff) or neon purple (#8b5cf6)
+- **Text**: White (#ffffff) and light gray (#e5e5e5)
+- **Highlights**: Gold (#ffd700) for premium touches
+- **Gradients**: Subtle dark gradients throughout
+
+### **Typography:**
+- **Headers**: Inter or Poppins (modern, clean)
+- **Body**: Open Sans or Lato (readable, professional)
+- **Accent**: Orbitron or Space Grotesk (futuristic, tech-forward)
+- **Sizes**: Responsive typography scale
+
+### **Layout:**
+- **Dark theme** with subtle gradients
+- **Lots of whitespace** and breathing room
+- **Consistent card heights** using CSS Grid/Flexbox
+- **Smooth animations** and micro-interactions
+- **Professional photography** as background elements
+- **Video backgrounds** where appropriate
+
+### **Animations:**
+- **Scroll-triggered** fade-ins and slide-ups
+- **Hover effects** on cards and buttons
+- **Loading animations** for images and videos
+- **Smooth page transitions**
+- **Parallax scrolling** on hero sections
+- **Counter animations** for statistics
+- **Particle animations** for backgrounds
+- **Glow effects** on interactive elements
+
+## **Technical Requirements**
+
+### **Video Background:**
+- **Format**: MP4 with H.264 codec
+- **Resolution**: 1920x1080 minimum
+- **Duration**: 10-30 seconds loop
+- **File Size**: Under 5MB for web optimization
+- **Fallback**: Static image for slower connections
+- **Mobile**: Disable video on mobile, use static image
+
+### **Responsive Design:**
+- **Mobile-first** approach
+- **Tablet optimization** for iPad viewing
+- **Desktop enhancement** with advanced animations
+- **Touch-friendly** navigation and interactions
+- **Video optimization** for different screen sizes
+
+### **SEO Optimization:**
+- **Meta titles** and descriptions for each page
+- **Open Graph** tags for social sharing
+- **Schema markup** for business information
+- **Alt text** for all images
+- **Semantic HTML** structure
+- **Fast loading** optimized images and videos
+
+### **Performance:**
+- **Lazy loading** for images and videos
+- **Optimized assets** and minified CSS/JS
+- **CDN-ready** structure
+- **Mobile performance** optimization
+- **Video compression** and optimization
+
+### **Accessibility:**
+- **WCAG 2.1** compliance
+- **Keyboard navigation** support
+- **Screen reader** compatibility
+- **High contrast** text and backgrounds
+- **Focus indicators** for interactive elements
+- **Video controls** for accessibility
+
+## **Content Requirements**
+
+### **Copywriting:**
+- **Professional tone** that builds trust
+- **Benefit-focused** rather than feature-focused
+- **Clear value propositions** for each service
+- **Social proof** through testimonials and case studies
+- **Strong CTAs** throughout the site
+- **USP messaging** consistently throughout
+
+### **Images:**
+- **High-quality photography** showcasing your work
+- **Professional headshots** of the team
+- **Before/after** project comparisons
+- **Lifestyle shots** of clients using your services
+- **Unsplash placeholders** for initial setup
+- **Video thumbnails** for portfolio items
+
+### **Case Studies:**
+- **Detailed project descriptions** with challenges and solutions
+- **Quantifiable results** (increased traffic, conversions, etc.)
+- **Client testimonials** with photos and company names
+- **Technology stack** used for each project
+- **Timeline and process** information
+- **Before/after** visual comparisons
+
+## **Lead Generation Features**
+
+### **Contact Forms:**
+- **Multi-step forms** for complex inquiries
+- **Project type selection** with conditional fields
+- **Budget range** and timeline questions
+- **File upload** capability for project briefs
+- **Email integration** for instant notifications
+- **Form validation** with smooth animations
+
+### **Lead Magnets:**
+- **Free website audit** with detailed report
+- **Creative brief template** download
+- **Photography style guide** PDF
+- **Video marketing checklist** download
+- **Software development roadmap** template
+- **Partner program materials** download
+
+### **Call-to-Actions:**
+- **"Get Free Quote"** buttons throughout
+- **"View Our Work"** links to portfolio
+- **"Download Resources"** for lead magnets
+- **"Schedule Consultation"** for phone calls
+- **"Start Your Project"** for immediate action
+- **"Join Partner Program"** for referrals
+
+## **SiteGround Compatibility**
+
+### **File Structure:**
+- **Clean HTML/CSS/JS** files
+- **Optimized images** in proper folders
+- **Video files** in dedicated folder
+- **No build process** required
+- **Standard web hosting** compatible
+
+### **Database:**
+- **No database** required for initial launch
+- **Static site** with contact form integration
+- **Email handling** through PHP or third-party service
+- **File uploads** handled securely
+
+### **Security:**
+- **Form validation** and sanitization
+- **CSRF protection** for forms
+- **Secure file uploads** (if applicable)
+- **HTTPS ready** configuration
+- **Video streaming** optimization
+
+## **Launch Checklist**
+
+### **Content:**
+- [ ] All pages populated with real content
+- [ ] Professional photography uploaded
+- [ ] Case studies completed with metrics
+- [ ] Testimonials collected and formatted
+- [ ] Contact information verified
+- [ ] Video backgrounds optimized and uploaded
+
+### **Technical:**
+- [ ] All links working and tested
+- [ ] Forms submitting correctly
+- [ ] Mobile responsiveness verified
+- [ ] Page load speeds optimized
+- [ ] SEO meta tags implemented
+- [ ] Video backgrounds working on all devices
+
+### **Marketing:**
+- [ ] Google Analytics installed
+- [ ] Social media links connected
+- [ ] Lead magnets created and linked
+- [ ] Email integration tested
+- [ ] Call-to-actions optimized
+- [ ] Partner program materials ready
+
+---
+
+**Final Note:** This site should feel like a premium creative + technical agency that serious business prospects would trust with their most important projects. The dark theme should feel sophisticated and professional, the video backgrounds should enhance the experience without being distracting, and every element should reinforce your unique positioning as the only agency that handles both visual storytelling AND technical implementation.
