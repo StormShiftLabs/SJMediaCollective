@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .test { background: #f0f0f0; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .error { background: #ffebee; color: #c62828; border: 1px solid #ffcdd2; }
+        .success { background: #e8f5e8; color: #2e7d32; border: 1px solid #c8e6c9; }
+    </style>
+</head>
+<body>
+    <h1>React App Debug Test</h1>
+    
+    <div class="test">
+        <h2>Test 1: Basic HTML Loading</h2>
+        <p>✅ This page loaded successfully</p>
+    </div>
+    
+    <div class="test">
+        <h2>Test 2: Check if assets exist</h2>
+        <p>Check the Network tab in your browser's developer tools to see if these files load:</p>
+        <ul>
+            <li><a href="/assets/index-DhJeHaSq.js" target="_blank">Main JS file</a></li>
+            <li><a href="/assets/style-BLXayxvW.css" target="_blank">CSS file</a></li>
+            <li><a href="/assets/vendor-react-BAUYdFmR.js" target="_blank">React vendor file</a></li>
+        </ul>
+    </div>
+    
+    <div class="test">
+        <h2>Test 3: Console Errors</h2>
+        <p>Open your browser's Developer Tools (F12) and check the Console tab for any JavaScript errors.</p>
+        <p>Common issues:</p>
+        <ul>
+            <li>Failed to load script files (404 errors)</li>
+            <li>JavaScript syntax errors</li>
+            <li>Module loading errors</li>
+            <li>CORS issues</li>
+        </ul>
+    </div>
+    
+    <div class="test">
+        <h2>Test 4: React App Mounting</h2>
+        <div id="root"></div>
+        <p>If you see content above this line, React is working. If not, check the console for errors.</p>
+    </div>
+    
+    <script>
+        // Test if we can access the DOM
+        console.log('Test page loaded successfully');
+        console.log('Root element:', document.getElementById('root'));
+        
+        // Test if we can load the main script
+        const script = document.createElement('script');
+        script.src = '/assets/index-DhJeHaSq.js';
+        script.type = 'module';
+        script.onload = function() {
+            console.log('✅ Main script loaded successfully');
+        };
+        script.onerror = function() {
+            console.error('❌ Failed to load main script');
+        };
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>
